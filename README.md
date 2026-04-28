@@ -1,2 +1,7 @@
-# demo-sosa-herrera-y-asoc-estudio-juridico
-Demo web para Sosa, Herrera y Asoc. Estudio Juridico — diseñada por eterlab.
+# Sosa, Herrera y Asoc. Estudio Juridico
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
